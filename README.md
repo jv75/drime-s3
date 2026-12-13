@@ -30,7 +30,7 @@
 
 ## Run in Docker
 
-Save the following as **`docker-compose.yml`** (same as [`docker-compose.yml`](./docker-compose.yml) in this repository), then edit **`DRIME_API_KEY`**, **`S3_ACCESS_KEY`**, and **`S3_SECRET_KEY`**.
+Save the following as **`docker-compose.yml`** (same as [`docker-compose.example.yml`](./docker-compose.example.yml) in this repository), then edit **`DRIME_API_KEY`**, **`S3_ACCESS_KEY`**, and **`S3_SECRET_KEY`**.
 
 ```yaml
 # drime-s3 — edit `environment`, then `docker compose up -d`.
