@@ -358,3 +358,15 @@ export function parseAuthorizationHeaderForTests(
 export function canonicalUriPathForTests(pathname: string): string {
   return canonicalUriPath(pathname);
 }
+
+/** Building blocks shared with query-string (presigned) Sig V4 verification. */
+export const sigV4Internals = {
+  AUTH_SCHEME,
+  toHex,
+  sha256Hex,
+  hmacSha256Raw,
+  canonicalUriPath,
+  canonicalQueryString,
+  buildCanonicalHeaders,
+  deriveSigningKey,
+};
